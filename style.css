@@ -1,0 +1,26 @@
+.example{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    border: 10px solid black;
+    padding: 10px;
+    margin: 10px;
+    color: white;
+    font-size: 20px;
+}
+.example2{
+    width:200px;
+    height:200px;
+    background-color: #0f3cf0;
+    border:10px solid black;
+    padding:20px;
+    margin:200px;
+    color:white;
+    font-size: 20px;
+}
+img.type1{
+    float: right;
+}
+img.type2{
+    float: left;
+}
